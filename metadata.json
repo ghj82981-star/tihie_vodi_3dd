@@ -1,0 +1,6 @@
+{
+  "name": "Тихие Воды",
+  "description": "Уютная пиксельная рыбалка с видом сверху: 54 страны, 540 водоёмов, садок, рынок и коллекция редких рыб.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
